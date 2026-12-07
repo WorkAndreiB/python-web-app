@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beyond-main.andrei-baciu94.workers.dev/sitemap.xml
